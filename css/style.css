@@ -2679,3 +2679,16 @@ h1, h2, h3 {
   .content-section:has(.intro-text){padding:40px 0 30px}
   .intro-text .intro-para{font-size:1.05rem}
 }
+
+.ct-spotlight {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0 50px;
+}
+.ct-spotlight img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+}
