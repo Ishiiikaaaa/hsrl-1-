@@ -24,18 +24,35 @@ section{padding:90px 6%}
 .center{text-align:center}
 
 /* ---------- NAV ---------- */
-nav{position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;background:rgba(10,31,68,.92);backdrop-filter:blur(12px);box-shadow:0 4px 25px rgba(0,0,0,.25)}
-.logo{color:#fff;font-size:26px;font-weight:800;letter-spacing:2px}
-.logo span{color:var(--gold)}
-nav ul{list-style:none;display:flex;gap:30px;align-items:center}
-nav a{color:#fff;text-decoration:none;font-size:15px;font-weight:500;position:relative;transition:.3s}
-nav ul a:not(.nav-btn)::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:2px;background:var(--gold);transition:.3s}
-nav ul a:not(.nav-btn):hover{color:var(--gold)}
-nav ul a:not(.nav-btn):hover::after{width:100%}
-.nav-btn{background:var(--gold);color:var(--navy)!important;padding:9px 22px;border-radius:30px;font-weight:700!important}
-.nav-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(247,183,51,.4)}
+/* ---------- HEADER (your nav) ---------- */
+.main-header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);box-shadow:0 4px 20px rgba(10,31,68,.12);height:90px}
+.main-header .container{max-width:1300px;height:100%;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between}
+.main-header .logo img{height:70px;display:block}
+.main-nav ul{list-style:none;display:flex;align-items:center;gap:26px}
+.main-nav a{text-decoration:none;color:var(--navy);font-weight:600;font-size:15px;padding:5px 0;position:relative;transition:color .3s}
+.main-nav a::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:2px;background:var(--gold);transition:width .3s}
+.main-nav a:hover,.main-nav a.active{color:var(--navy2)}
+.main-nav a:hover::after,.main-nav a.active::after{width:100%}
+.hamburger{display:none;font-size:2rem;background:none;border:none;cursor:pointer;color:var(--navy)}
 
-/* ---------- HERO ---------- */
+@media(max-width:1100px){
+  .main-nav ul{gap:16px}
+  .main-nav a{font-size:14px}
+}
+@media(max-width:900px){
+  .hamburger{display:block}
+  .main-nav{position:absolute;top:90px;left:0;width:100%;background:#fff;box-shadow:0 10px 20px rgba(10,31,68,.15);display:none}
+  .main-nav.active{display:block}
+  .main-nav ul{flex-direction:column;align-items:flex-start;gap:18px;padding:25px 30px}
+}
+
+/* ---------- HERO (your photo) ---------- */
+.hero{position:relative;min-height:620px;display:flex;align-items:center;padding:80px 6% 140px;color:#fff;overflow:hidden}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(110deg,rgba(7,21,48,.9) 0%,rgba(10,31,68,.6) 55%,rgba(10,31,68,.2) 100%)}
+.hero-inner{position:relative;z-index:2}
+
+/* ---------- HERO ---------- 
 .hero{position:relative;min-height:620px;display:flex;align-items:center;padding:80px 6% 140px;color:#fff;
   background:linear-gradient(110deg,rgba(7,21,48,.92) 0%,rgba(10,31,68,.7) 55%,rgba(10,31,68,.25) 100%),
   url("https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1800&q=80") center/cover no-repeat}
@@ -50,7 +67,7 @@ nav ul a:not(.nav-btn):hover::after{width:100%}
 .btn.line{border:2px solid #fff;color:#fff}
 .btn:hover{transform:translateY(-4px)}
 .btn.line:hover{background:#fff;color:var(--navy)}
-@keyframes rise{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:none}} */
 
 /* ---------- STATS STRIP ---------- */
 .stats{position:relative;z-index:5;display:grid;grid-template-columns:repeat(4,1fr);max-width:1000px;margin:-70px auto 0;background:#fff;border-radius:20px;box-shadow:0 20px 50px rgba(10,31,68,.22);overflow:hidden}
@@ -180,19 +197,33 @@ h2::after{content:"";display:block;width:70px;height:5px;border-radius:5px;backg
 <body>
 
 <!-- NAV BAR -->
-<nav>
-  <div class="logo">HS<span>RL</span></div>
-  <ul>
-    <li><a href="#">Home</a></li>
-    <li><a href="#invest">Investing</a></li>
-    <li><a href="#speeds">Speeds</a></li>
-    <li><a href="#chargers">Chargers</a></li>
-    <li><a href="#how" class="nav-btn">How to Charge</a></li>
-  </ul>
-</nav>
+<header class="main-header">
+    <div class="container">
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Highway Stops Retail Logo">
+        </a>
+
+        <button class="hamburger" id="hamburger">☰</button>
+
+        <nav class="main-nav">
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contract.html">Contract Management</a></li>
+                <li><a href="locations.html">Station Finder</a></li>
+                <li><a href="offers.html">Valeting</a></li>
+                <li><a href="services.html" class="active">EV Charging</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
 
 <!-- BIG PHOTO / HERO -->
-<header class="hero">
+<section class="hero">
+  <img src="images/ev-hero.jpg" alt="EV Charging at Highway Stops" class="hero-img">
   <div class="hero-inner">
     <span class="kicker">⚡ EV Charging</span>
     <h1>Whatever you drive, <em>we're ready</em> for you.</h1>
@@ -202,7 +233,7 @@ h2::after{content:"";display:block;width:70px;height:5px;border-radius:5px;backg
       <a href="#speeds" class="btn line">Charging Speeds</a>
     </div>
   </div>
-</header>
+</section>
 
 <!-- STATS STRIP -->
 <div class="stats">
@@ -389,5 +420,12 @@ h2::after{content:"";display:block;width:70px;height:5px;border-radius:5px;backg
     </div>
 </footer>
 
+  <script>
+document.getElementById('hamburger').addEventListener('click',function(){
+  document.querySelector('.main-nav').classList.toggle('active');
+});
+</script>
+
+  
 </body>
 </html>
