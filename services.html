@@ -133,7 +133,28 @@ h2::after{content:"";display:block;width:70px;height:5px;border-radius:5px;backg
 .step h3{color:var(--navy);margin-bottom:8px}
 
 /* ---------- FOOTER ---------- */
-footer{background:linear-gradient(135deg,var(--navy),var(--deep));color:#c5d0e3;text-align:center;padding:30px;border-top:4px solid var(--gold)}
+/* ---------- FOOTER ---------- */
+.main-footer{background:linear-gradient(135deg,#0A1F44,#071530);color:#fff;padding:60px 0 25px;border-top:4px solid var(--gold);font-size:1rem}
+.main-footer .container{max-width:1200px;margin:0 auto;padding:0 20px}
+.main-footer .footer-content{display:grid;grid-template-columns:1.2fr 1fr 1.3fr;gap:60px;align-items:start}
+.main-footer .footer-section h4{color:#fff;font-size:1.2rem;margin-bottom:18px;padding-bottom:10px;border-bottom:2px solid var(--gold);display:inline-block}
+.main-footer .footer-section p{margin:0 0 12px;line-height:1.7;color:#c5d0e3}
+.main-footer .footer-section ul{list-style:none}
+.main-footer .footer-section li{margin-bottom:10px;overflow-wrap:break-word}
+.main-footer .footer-section li p{margin:0}
+.main-footer .footer-section a{color:#c5d0e3;text-decoration:none;display:block;transition:.3s}
+.main-footer .footer-section a:hover{color:var(--gold);padding-left:6px}
+.main-footer .footer-bottom{text-align:center;margin-top:45px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:.92rem}
+.main-footer .footer-bottom p{margin:0 0 6px;color:#c5d0e3}
+
+@media(max-width:900px){
+  .main-footer .footer-content{grid-template-columns:1fr 1fr;gap:40px}
+  .main-footer .footer-section:last-child{grid-column:1/-1}
+}
+@media(max-width:600px){
+  .main-footer .footer-content{grid-template-columns:1fr;gap:30px}
+  .main-footer .footer-section:last-child{grid-column:auto}
+}
 
 /* ---------- RESPONSIVE ---------- */
 @media(max-width:900px){
@@ -334,7 +355,39 @@ footer{background:linear-gradient(135deg,var(--navy),var(--deep));color:#c5d0e3;
   </div>
 </section>
 
-<footer>© HSRL. All rights reserved.</footer>
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Highway Stops Retail is a leading independent forecourt retailer in the UK, focused on providing premium fuel and a quality retail experience.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="locations.html">Our Locations</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="slavery.html">Slavery Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><p>Unit 4, Metro Trading Centre, Second Way, Wembley, Middlesex, HA9 0YJ</p></li>
+                    <li><p>Tel: 020 8900 1009</p></li>
+                    <li><p>Email: enquiries@highwaystops.co.uk</p></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Highway Stops Retail Ltd</p>
+            <p class="footer-legal">Copyright Highway Stops Retail Ltd. | All Rights Reserved | Registered in England &amp; Wales</p>
+            <p>Number: 07732029 | VAT Number GB 310 7312 54</p>
+        </div>
+    </div>
+</footer>
 
 </body>
 </html>
