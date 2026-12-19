@@ -1,172 +1,223 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Offers | Highway Stops Retail Ltd</title>
-    <link rel="stylesheet" href="css/style.css">
-
-    <!-- ADDED: Swiper.js CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valeting | Highway Stops Retail</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
-<body> 
+<body class="valeting">
 
-    <header class="main-header">
-        <div class="container">
-    <a href="index.html" class="logo">
-        <img src="images/logo.png" alt="Highway Stops Retail Logo">
-    </a>
-
-    <button class="hamburger" id="hamburger">☰</button>
-
-    <nav class="main-nav">
-        <ul id="menu">
-            <li><a href="index.html" class="active">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="contract.html">Contract Management</a></li>
-            <li><a href="locations.html">Station Finder</a></li>
-            <li><a href="offers.html">Offers</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-        </ul>
-    </nav>
-
-</div>
-
+<header class="main-header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Highway Stops Retail Logo">
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+        <nav class="main-nav">
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contract.html">Contract Management</a></li>
+                <li><a href="locations.html">Station Finder</a></li>
+                <li><a href="offers.html" class="active">Valeting</a></li>
+                <li><a href="services.html">EV Charging</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
 
+<!-- ===== HERO ===== -->
+<section class="vl-hero">
+    <img src="images/Stop Superwash.jpg" alt="Car wash and valeting at Highway Stops Retail">
+    <div class="vl-wrap vl-hero-text">
+        <span class="vl-kicker">Car Wash &amp; Valeting</span>
+        <h1>Pull in grubby.<br><span>Drive out gleaming.</span></h1>
+    </div>
+</section>
 
-    <main>
-        <section class="content-section">
-            <div class="container">
-                <h2>Current Offers</h2>
-                <p class="offers-intro">All stores offer a wide range of shop & forecourt offers.</p>
+<!-- ===== INTRO ===== -->
+<section class="vl-wrap">
+    <div class="vl-intro-box">
+        <p class="vl-intro-big">Everything your car needs in one stop: an automated gantry car wash, self serve jet wash bays, powerful vacuums and an airline for your tyres. The latest wash technology, every way to pay, no booking – just turn up and get clean.</p>
+        <p>HSRL has invested in the latest wash equipment and pay stations, so every visit is quicker, easier and kinder to your car all available to use.</p>
+    </div>
+</section>
 
-                <!-- New Scrolling Offers Section -->
-                <div class="offers-scroller">
-                    <div class="offers-track">
-                        <!-- Add your offer images here. They will be duplicated by the script -->
-                        <div class="offer-item">
-                            <img src="images/offer-1.jpg" alt="Special Offer 1">
-                        </div>
-                        <div class="offer-item">
-                            <img src="images/offer-2.jpg" alt="Special Offer 2">
-                        </div>
-                        <div class="offer-item">
-                            <img src="images/offer-3.jpg" alt="Special Offer 3">
-                        </div>
-                        <div class="offer-item">
-                            <img src="images/offer-4.jpg" alt="Special Offer 4">
-                        </div>
-                        <div class="offer-item">
-                            <img src="images/offer-3.jpg" alt="Special Offer 3">
-                        </div>
-                        <div class="offer-item">
-                            <img src="images/offer-2.jpg" alt="Special Offer 2">
-                        </div>
-                        <div class="offer-item">
-                            <img src="images/offer-1.jpg" alt="Special Offer 1">
-                        </div>
-                        <div class="offer-item">
-                            <img src="images/offer-4.jpg" alt="Special Offer 4">
-                        </div>
-                    </div>
-                </div>
+<!-- ===== 3 SERVICE CARDS ===== -->
+<section class="vl-wrap vl-cards-wrap">
+    <div class="vl-cards">
+        <a href="#gantry" class="vl-card">
+            <div class="vl-icon">🚗</div>
+            <h3>Automated gantry car wash</h3>
+            <p>Sit back while the machine does all the work</p>
+        </a>
+        <a href="#jetwash" class="vl-card">
+            <div class="vl-icon">💦</div>
+            <h3>Self serve jet wash bays</h3>
+            <p>Hands-on cleaning with professional equipment, your way</p>
+        </a>
+        <a href="#vacuum" class="vl-card">
+            <div class="vl-icon">🌀</div>
+            <h3>Vacuum &amp; Airline</h3>
+            <p>Fresh interior, tyres at the right pressure.</p>
+        </a>
+    </div>
+</section>
 
-                <!-- Fuels & Valeting Services Section -->
-                <div class="offers-details">
-
-                    <h3 class="services-main-heading">Fuels & Valeting Services</h3>
-                    <p class="services-description">
-                        We provide premium fuels from trusted brands such as BP, Shell, and ESSO, ensuring quality and performance for every vehicle.
-                        Alongside this, our valeting facilities include air machines, jet wash, car wash, and vacuum cleaners to keep your car running smoothly and looking spotless.
-                    </p>
-
-                    <!-- Fuels -->
-                    <h4 class="services-subheading">Fuels</h4>
-
-                    <div class="services-grid">
-
-                        <div class="service-card">
-                            <h5>BP</h5>
-                            <p>BP fuels are crafted to ensure reliable performance, supporting smooth engine function and efficient driving every time you fill up.</p>
-                        </div>
-
-                        <div class="service-card">
-                            <h5>Shell</h5>
-                            <p>Shell brings innovative fuel solutions that enhance engine life, improve efficiency, and contribute to a cleaner, more comfortable drive.</p>
-                        </div>
-
-                        <div class="service-card">
-                            <h5>ESSO</h5>
-                            <p>ESSO is known for dependable fuel quality, offering consistent power and mileage while helping engines run cleaner and longer.</p>
-                        </div>
-
-                    </div>
-
-                    <!-- Valeting Services -->
-                    <h4 class="services-subheading">Valeting Services</h4>
-
-                    <div class="services-grid">
-
-                        <div class="service-card">
-                            <h5>Air Machine</h5>
-                            <p>Our tyre air machines make pressure checks quick and accurate, helping you maintain safety and fuel economy on the road.</p>
-                        </div>
-
-                        <div class="service-card">
-                            <h5>Jet Wash</h5>
-                            <p>The high-pressure jet wash removes stubborn dirt and grime, giving your vehicle a refreshed and well-protected finish.</p>
-                        </div>
-
-                        <div class="service-card">
-                            <h5>Car Wash</h5>
-                            <p>With our automated car wash, your car receives a thorough, gentle clean that saves time while maintaining its shine.</p>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-        </section>
-
-    </main>
-
-     <footer class="main-footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>About Us</h4>
-                    <p>Highway Stops Retail is a leading independent forecourt retailer in the UK, focused on providing premium fuel and a quality retail experience.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="locations.html">Our Locations</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                        <li><a href="slavery.html">Slavery Policy</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact Info</h4>
-                     <ul>
-                        <li><p>Unit 4, Metro Trading Centre, Second Way, Wembley, Middlesex, HA9 0YJ</p></li>
-                        <li><p>Tel: 020 8900 1009</p></li>
-                        <li><p>Email: enquiries@highwaystops.co.uk</p></li>
-                    </ul>
-                </div>
-            </div>
-<div class="footer-bottom">
-    <p>© 2024 Highway Stops Retail Ltd</p>
-    <p class="footer-legal">Copyright Highway Stops Retail Ltd. | All Rights Reserved | Registered in England &amp; Wales </p>
-    <p>Number: 07732029 | VAT Number GB 310 7312 54</p>
-</div>
+<!-- ===== GANTRY ===== -->
+<section class="vl-section" id="gantry">
+    <div class="vl-wrap vl-split">
+        <div>
+            <span class="vl-kicker dark">01 · Gantry wash</span>
+            <h2>Automated gantry car wash</h2>
+            <p class="vl-lead">A thorough clean in minutes – without lifting a finger.</p>
+            <p>Our automated gantry washes move over your stationary vehicle, giving it a consistent, all-over clean every time. Choose your programme, drive into position and let the gantry handle the rest. It's the quickest way to get road grime, salt and traffic film off your car.</p>
+            <p>Perfect for a regular maintenance wash, a quick spruce-up before a big day out, or keeping winter road salt from building up on your paintwork.</p>
         </div>
-    </footer>
+        <div class="vl-box">
+            <h3>What's included</h3>
+            <ul class="vl-ticks">
+                <li>Pre-wash to loosen dirt and traffic film</li>
+                <li>Full body wash and rinse</li>
+                <li>Wheel and lower-body clean</li>
+                <li>Protective wax finish</li>
+                <li>ShineTecs high-gloss shine and protection</li>
+                <li>Blow dry to help prevent water spots</li>
+            </ul>
+        </div>
+    </div>
+</section>
 
-    <script src="js/script.js"></script>
+<!-- ===== JET WASH ===== -->
+<section class="vl-section vl-dark" id="jetwash">
+    <div class="vl-wrap">
+        <div class="vl-head">
+            <span class="vl-kicker">02 · Jet wash</span>
+            <h2>Self serve jet wash</h2>
+            <p class="vl-lead">Take control and clean every corner.</p>
+        </div>
+        <div class="vl-two">
+            <p>Prefer to do it yourself? Our self serve jet wash bays put professional-grade equipment in your hands. Pay at the bay, pick your setting and go – you're in charge of where the water goes and how long you spend.</p>
+            <p>Ideal for muddy 4x4s, vans, motorbikes, bikes, caravans and anything that won't fit through the gantry – or simply for drivers who like to do it themselves.</p>
+        </div>
+        <div class="vl-steps">
+            <div class="vl-step"><span>1</span><h4>Pre-soak</h4><p>Breaks down stubborn dirt, bugs and grime.</p></div>
+            <div class="vl-step"><span>2</span><h4>Foam brush</h4><p>Rich foam for a gentle hand-scrub.</p></div>
+            <div class="vl-step"><span>3</span><h4>High-pressure rinse</h4><p>Blasts away suds and loosened dirt.</p></div>
+            <div class="vl-step"><span>4</span><h4>Wax &amp; final rinse</h4><p>Adds shine and helps water bead off.</p></div>
+            <div class="vl-step"><span>5</span><h4>Reverse Osmosis or Hand Dryer</h4><p>Will help to prevent water spots</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== VACUUM & AIRLINE ===== -->
+<section class="vl-section" id="vacuum">
+    <div class="vl-wrap">
+        <div class="vl-head">
+            <span class="vl-kicker dark">03 · Inside &amp; tyres</span>
+            <h2>Vacuum &amp; airline</h2>
+            <p class="vl-lead">Finish the job inside and out.</p>
+        </div>
+        <div class="vl-two">
+            <div class="vl-info">
+                <div class="vl-icon">🧹</div>
+                <h3>Vacuum</h3>
+                <p>Powerful, high-suction vacuums to lift crumbs, sand, pet hair and everyday dirt from carpets, seats, mats and the boot. Long hoses reach every corner of the car, so you can park up, open the doors and get going.</p>
+            </div>
+            <div class="vl-info">
+                <div class="vl-icon">🛞</div>
+                <h3>Airline</h3>
+                <p>Check and top up your tyre pressures in seconds with our electronic air machines. Correctly inflated tyres grip better, wear more evenly and help you get more miles from every tank or charge.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== LATEST TECHNOLOGY ===== -->
+<section class="vl-section vl-tint">
+    <div class="vl-wrap">
+        <div class="vl-head">
+            <span class="vl-kicker dark">Technology</span>
+            <h2>The latest technology</h2>
+            <p class="vl-lead">Modern kit for a better clean.</p>
+            <p>We've invested in up-to-date wash equipment and pay stations, so every visit is quicker, easier and kinder to your car.</p>
+        </div>
+        <div class="vl-tech">
+            <div class="vl-tech-item"><h4>Smart vehicle sensing</h4><p>The rollover reads the shape of your vehicle and adjusts its brushes, jets and dryers to match, for an even clean from bumper to bumper.</p></div>
+            <div class="vl-tech-item"><h4>Gentle on paintwork</h4><p>Modern soft-touch wash materials and precision high-pressure jets lift dirt away while looking after your finish.</p></div>
+            <div class="vl-tech-item"><h4>Touchscreen pay stations</h4><p>Clear, easy-to-use screens show every programme and price up front, so you know exactly what you're getting before you pay.</p></div>
+            <div class="vl-tech-item"><h4>Efficient by design</h4><p>Precisely measured water and cleaning products mean a great result with less waste.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PARTNERS ===== -->
+<section class="vl-section vl-dark">
+    <div class="vl-wrap">
+        <div class="vl-head">
+            <span class="vl-kicker">Our partners</span>
+            <h2>Powered by WashTec &amp; AUWA</h2>
+            <p class="vl-lead">We've chosen industry-leading partners for every part of the wash – from the machine itself to the products that touch your paintwork.</p>
+        </div>
+        <div class="vl-partners">
+            <div class="vl-partner"><small>The machine</small><h3>WashTec</h3><p>Our gantry car washes are built by WashTec, the German engineering company that's one of the world's leading names in car wash technology. Precise, reliable and designed to give every vehicle a consistent, high-quality clean.</p></div>
+            <div class="vl-partner"><small>The chemistry</small><h3>AUWA wash chemicals</h3><p>AUWA products are made by WashTec's own chemicals specialist and are matched to the machine for the best possible results. They use high-quality ingredients and environmentally conscious, fast-biodegrading formulas.</p></div>
+            <div class="vl-partner"><small>The finish</small><h3>ShineTecs</h3><p>Part of AUWA's premium TecsLine range, ShineTecs gives your car a brilliant, high-gloss shine and adds a layer of protection to your paintwork.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PAYMENTS ===== -->
+<section class="vl-section vl-pay">
+    <div class="vl-wrap vl-narrow">
+        <h2>Pay any way you like</h2>
+        <p>Every service accepts every way to pay – tap your card or phone, use chip and PIN, or pay with cash and coins at the counter.</p>
+        <div class="vl-badges">
+            <span>Contactless</span><span>Apple Pay</span><span>Google Pay</span><span>Chip &amp; PIN</span><span>Debit &amp; credit cards</span><span>Cash &amp; coins</span>
+        </div>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Highway Stops Retail is a leading independent forecourt retailer in the UK, focused on providing premium fuel and a quality retail experience.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="locations.html">Our Locations</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="slavery.html">Slavery Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><p>Unit 4, Metro Trading Centre, Second Way, Wembley, Middlesex, HA9 0YJ</p></li>
+                    <li><p>Tel: 020 8900 1009</p></li>
+                    <li><p>Email: enquiries@highwaystops.co.uk</p></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Highway Stops Retail Ltd</p>
+            <p class="footer-legal">Copyright Highway Stops Retail Ltd. | All Rights Reserved | Registered in England &amp; Wales</p>
+            <p>Number: 07732029 | VAT Number GB 310 7312 54</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+document.getElementById('hamburger').addEventListener('click', function () {
+    document.querySelector('.main-nav').classList.toggle('active');
+});
+</script>
 </body>
 </html>
